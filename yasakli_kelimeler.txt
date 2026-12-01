@@ -1,0 +1,4 @@
+# Sansurlenecek kelimeler - her satira bir kelime yazin.
+# '#' ile baslayan satirlar yok sayilir. Buyuk/kucuk harf fark etmez.
+nazi
+nigga

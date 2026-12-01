@@ -1,0 +1,6 @@
+# Kanal üyelerinin kişisel verileri - GitHub a yüklenmez
+*.csv
+!ornek_uyeler.csv
+__pycache__/
+*.pyc
+.venv/
